@@ -227,7 +227,7 @@
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2026 Sri Venkateswara Manpower Services Private Limited. All Rights Reserved.</p>
+        <p>&copy; 2026 Sri Venkateswara Manpower Solutions. All Rights Reserved.</p>
     </footer>
 
 </body>
